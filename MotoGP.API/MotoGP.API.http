@@ -1,0 +1,6 @@
+@MotoGP.API_HostAddress = http://localhost:5249
+
+GET {{MotoGP.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
